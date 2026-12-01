@@ -1,1 +1,6 @@
-# insta-pvt-api
+git fetch origin
+git checkout <head-branch>
+git mv qube_vader README.md
+git add README.md qube_vader
+git commit -m "Restore README.md filename"
+git push
